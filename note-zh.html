@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>有序概率单纯形上 ℓᵖ 距离的最佳常数</title>
+<style>
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;background:#e8ecef;color:#202934;font:11pt/1.65 "Microsoft YaHei","Noto Sans CJK SC",sans-serif}.sheet{background:#fff;width:210mm;min-height:297mm;margin:6mm auto;padding:18mm 20mm 19mm;position:relative;break-after:page}.sheet:last-child{break-after:auto}.head,.foot{font:9pt/1.4 "Microsoft YaHei",sans-serif;color:#49616a}.head{display:flex;justify-content:space-between;border-bottom:1px solid #aebec1;padding-bottom:3mm;margin-bottom:8mm}.foot{position:absolute;bottom:9mm;left:20mm;right:20mm;border-top:1px solid #d4dcdf;padding-top:2mm;display:flex;justify-content:space-between}h1{font-size:23pt;line-height:1.38;letter-spacing:-.3pt;margin:0 0 4mm}h2{font-size:16pt;margin:0 0 3.2mm;color:#183d46}h3{font-size:12pt;color:#183d46;margin:5mm 0 1.5mm}p{margin:2.2mm 0}table{width:100%;border-collapse:collapse;margin:3mm 0}th,td{padding:1.5mm 2.4mm;text-align:center;border-bottom:1px solid #d6dfe1}th{background:#edf3f2;color:#20464b}td:first-child,th:first-child{text-align:left}.eq{font:14pt/1.5 Cambria,"Times New Roman",serif;text-align:center;margin:3mm 0}.math{font-family:Cambria,"Times New Roman",serif;font-size:1.12em}.block{background:#f0f5f4;border-left:3px solid #25766c;padding:2.6mm 4mm;margin:3.5mm 0}.small{font-size:9.5pt;line-height:1.55}.frac{display:inline-flex;flex-direction:column;vertical-align:middle;align-items:stretch;text-align:center;line-height:1.22;margin:0 .15em}.frac>span:first-child{border-bottom:1px solid currentColor;padding:0 .25em .12em}.frac>span:last-child{padding:.08em .25em 0}sup,sub{font-size:.73em;line-height:0}a{color:#145d67;text-decoration:underline;text-underline-offset:.13em}@media print{body{background:white}.sheet{margin:0}*{print-color-adjust:exact}}@media screen and (max-width:790px){.sheet{width:100%;min-height:0;margin:0;padding:6vw}.foot{position:static;margin-top:7mm}.eq{font-size:12pt}}
+</style>
+<main>
+<section class="sheet"><header class="head"><span>数学研究短稿</span><span>2026 年 11 月 26 日</span></header>
+<h1>有序概率单纯形上 ℓ<sup>p</sup> 距离的最佳常数</h1>
+<p>四项比例分别表示赞成、中立、反对和拒答，总和为 1。如果赞成与中立持续增加，反对持续减少，从起点到中间状态的距离却可能大于到终点的距离。本文求出两段距离之比的最大值，并给出所有指数下取到等号的构造。</p>
+<h3>问题与四项比例的答案</h3>
+<p>写 <i>A</i> ≼ <i>B</i> 表示前两项不减、第三项不增，第四项由总和确定。以标准 ℓ<sup>p</sup> 范数衡量四项变化，记为 <span class="math">d<sub>p</sub>(A,B) = ‖B − A‖<sub>p</sub></span>。对 <i>A</i> ≼ <i>B</i> ≼ <i>C</i>、<i>A</i> ≠ <i>C</i>，定义 <span class="math">K<sub>p</sub> = sup d<sub>p</sub>(A,B) / d<sub>p</sub>(A,C)</span>。同一常数也控制末段与全段之比，因为两段增量可以交换，再以足够小的比例嵌入单纯形内部。</p>
+<div class="block"><b>定理 1.</b> 当 1 ≤ <i>p</i> &lt; ∞ 时，精确常数为
+<div class="eq">K<sub>p</sub><sup>p</sup> = max { <span class="frac"><span>1 + 2<sup>p−1</sup></span><span>2</span></span> , <span class="frac"><span>2</span><span>1 + 3<sup>1−p</sup></span></span> }.</div>
+当 1 &lt; <i>p</i> &lt; 2 时第二项较大；当 <i>p</i> &gt; 2 时第一项较大。<i>p</i> = 1 和 2 时两项相等。端点值为 <span class="math">K<sub>1</sub> = 1</span>、<span class="math">K<sub>2</sub> = √(3/2)</span>、<span class="math">K<sub>∞</sub> = 2</span>。</div>
+<h3>达到最坏情形的一组数据</h3>
+<table><thead><tr><th>状态</th><th>赞成</th><th>中立</th><th>反对</th><th>拒答</th></tr></thead><tbody>
+<tr><td>A</td><td>20%</td><td>20%</td><td>30%</td><td>30%</td></tr>
+<tr><td>B</td><td>30%</td><td>30%</td><td>30%</td><td>10%</td></tr>
+<tr><td>C</td><td>30%</td><td>30%</td><td>20%</td><td>20%</td></tr></tbody></table>
+<p>最大坐标差先达 20 个百分点，到终点却只有 10 个百分点。平方欧氏距离分别为 600 和 400（单位为百分点的平方）。这组严格为正的数据同时达到 <i>p</i> = 2 和 <i>p</i> = ∞ 的界。</p>
+<h3>与已发表工作的关系</h3>
+<p>Shen 的例 3、例 4 已给出四项距离违反单调性的实例，例 4 的最大坐标差之比为 0.5/0.4 = 1.25 [2]。本文将这一现象量化为可达到的全局上界。Wei 的式 (19) 对最大坐标差施加严格递减的余弦变换，故上表也直接反驳其命题 1(4) 在 <i>k</i> = 3 时的断言 [1]。</p>
+<footer class="foot"><span>有序概率单纯形上 ℓᵖ 距离的最佳常数</span><span>1 / 3</span></footer></section>
+<section class="sheet"><header class="head"><span>最佳常数</span><span>一般维数与证明</span></header>
+<h2>任意数目的上升项与下降项</h2>
+<p>取整数 <i>m,n</i> ≥ 1。设 <i>m</i> 项沿序关系不减，另有 <i>n</i> 项不增，最后一项补足总和至 1。用非负向量 <i>u</i>、<i>v</i> 分别记录前两组变化的大小，令 <span class="math">S = ∑u<sub>i</sub></span>、<span class="math">T = ∑v<sub>j</sub></span>。最后一项的有符号变化为 <i>T − S</i>。写 <span class="math">x = (u,v)</span>，则距离的 <i>p</i> 次方为</p>
+<div class="eq">F<sub>p</sub>(x)<sup>p</sup> = ∑u<sub>i</sub><sup>p</sup> + ∑v<sub>j</sub><sup>p</sup> + |S − T|<sup>p</sup>.</div>
+<p>若 <i>x</i>、<i>y</i> 分别是从起点到中间和终点的增量，则 0 ≤ <i>x</i> ≤ <i>y</i> 逐项成立。反过来，任意这样的有限向量均可共同缩小后从单纯形重心出发实现，缩放不改变距离比。</p>
+<div class="block"><b>定理 2.</b> 记 <span class="math">H<sub>m,n</sub>(p) = (1 + m<sup>1−p</sup>) / (m<sup>1−p</sup> + (n+1)<sup>1−p</sup>)</span>。对 1 ≤ <i>p</i> &lt; ∞，最佳常数的 <i>p</i> 次方为 <span class="math">max{H<sub>m,n</sub>(p), H<sub>n,m</sub>(p)}</span>。两项都有对应的等号构造。</div>
+<h3>上界</h3>
+<p>先取 <i>S</i> ≥ <i>T</i> 且 <i>x</i> ≠ 0，记 <span class="math">U = ∑u<sub>i</sub><sup>p</sup></span>。非负数的 <i>p</i> 次方之和至多是其总和的 <i>p</i> 次方，因此 <span class="math">F<sub>p</sub>(x)<sup>p</sup> ≤ U + S<sup>p</sup></span>。对 <i>y</i> 用撇号标记各变量。其 <i>n</i> 个下降量与最后一项的绝对变化之和满足 <span class="math">T′ + |S′ − T′| ≥ S′ ≥ S</span>。对这 <i>n</i> + 1 个数用凸性，得到</p>
+<div class="eq">F<sub>p</sub>(y)<sup>p</sup> ≥ U + (n+1)<sup>1−p</sup>S<sup>p</sup>, &emsp; U ≥ m<sup>1−p</sup>S<sup>p</sup>.</div>
+<p>因此分子与分母之比至多为 <span class="math">(z+1)/(z+(n+1)<sup>1−p</sup>)</span>，其中 <span class="math">z = U/S<sup>p</sup></span>。此式关于 <i>z</i> 不增，代入最小值 <span class="math">m<sup>1−p</sup></span> 即得 <span class="math">H<sub>m,n</sub>(p)</span>。若 <i>T</i> ≥ <i>S</i>，交换两组即可。<i>x</i> = 0 时比值为零。</p>
+<h3>取等、端点与分支交点</h3>
+<p>将 <i>x</i> 的每个上升量设为 1/<i>m</i>、下降量设为 0。构造 <i>y</i> 时保持上升量，令每个下降量为 1/(<i>n</i>+1)。上段所有不等式同时取等。交换两组得到另一支。令 <i>p</i> → ∞，有限维范数逐点收敛，且这两组等号构造与 <i>p</i> 无关，因此无穷范数的最佳常数为 <span class="math">max{min(m,n+1), min(n,m+1)}</span>。</p>
+<p>代入 <i>m</i> = 2、<i>n</i> = 1 即得定理 1。令 <i>t</i> = <i>p</i> − 1，两支之差与 <span class="math">2<sup>t</sup> + (2/3)<sup>t</sup> + 3<sup>−t</sup> − 3</span> 同号。此函数严格凸，在 <i>t</i> = 0、1 处为零，故在两零点之间为负，在 1 右侧为正。<span style="float:right">□</span></p>
+<footer class="foot"><span>有序概率单纯形上 ℓᵖ 距离的最佳常数</span><span>2 / 3</span></footer></section>
+<section class="sheet"><header class="head"><span>距离公式的修正</span><span>必要充分条件与文献</span></header>
+<h2>能否只调低拒答项的权重？</h2>
+<p>回到四项比例。前三项的尺度保持为 1，把最后一项的差值乘 <i>λ</i> ≥ 0，再计算标准 ℓ<sup>p</sup> 距离。所谓沿包含链单调，是指对每条 <i>A</i> ≼ <i>B</i> ≼ <i>C</i>，从 <i>A</i> 到 <i>B</i> 和从 <i>B</i> 到 <i>C</i> 的距离都不超过从 <i>A</i> 到 <i>C</i> 的距离。</p>
+<table><thead><tr><th>距离</th><th>保证所有包含链单调的权重（充要条件）</th></tr></thead><tbody>
+<tr><td>ℓ¹，绝对差之和</td><td>0 ≤ λ ≤ 1</td></tr><tr><td>ℓᵖ，1 &lt; p &lt; ∞</td><td>λ = 0</td></tr><tr><td>ℓ∞，最大坐标差</td><td>0 ≤ λ ≤ 1/2</td></tr></tbody></table>
+<h3>证明</h3>
+<p><b>绝对差之和。</b> 记三项增量为 <i>u,v,w</i> ≥ 0，前两项上升，第三项下降。距离为 <span class="math">u+v+w+λ|u+v−w|</span>。单独把任何一项增大 <i>h</i> 时，前三项之和增加 <i>h</i>，最后一项至多减少 <i>λh</i>。故 <i>λ</i> ≤ 1 足够。反之从 (1,0,0) 走到 (1,0,<i>h</i>)，其中 0 &lt; <i>h</i> &lt; 1，距离变化为 (1−<i>λ</i>)<i>h</i>，故 <i>λ</i> &gt; 1 时倒挂。</p>
+<p><b>中间指数。</b> 在同一路径上，距离的 <i>p</i> 次方为 <span class="math">1+h<sup>p</sup>+λ<sup>p</sup>(1−h)<sup>p</sup></span>。它在 <i>h</i> = 0 的右导数为 <span class="math">−pλ<sup>p</sup></span>。所以无论赋予多小的正权重，都有足够短的一步使距离严格减小。<i>λ</i> = 0 时逐项单调。</p>
+<p><b>最大坐标差。</b> 设 <span class="math">M = max(u,v,w)</span>。因 <span class="math">|u+v−w| ≤ max(u+v,w) ≤ 2M</span>，<i>λ</i> ≤ 1/2 时加权最大值恰等于 <i>M</i>。反之取 <span class="math">x=(1,1,0), y=(1,1,1)</span>，两距离分别为 <span class="math">max(1,2λ)</span> 与 <span class="math">max(1,λ)</span>。对一切 <i>λ</i> &gt; 1/2，前者严格更大。以上增量按第 2 页的缩放论证均可在内部实现。<span style="float:right">□</span></p>
+<h3>参考文献与优先权</h3>
+<p class="small">[1] Guiwu Wei (2017). <a href="https://informatica.vu.lt/journal/INFORMATICA/article/858/read">Some Cosine Similarity Measures for Picture Fuzzy Sets and Their Applications to Strategic Decision Making</a>. <i>Informatica</i> 28, 547–564. 式 (19)，命题 1(4)。</p>
+<p class="small">[2] Yonghong Shen (2026). <a href="https://doi.org/10.1007/s12559-026-10656-w">Dynamic Picture Fuzzy Sets and Its Applications</a>. <i>Cognitive Computation</i> 18, 119. 评注 5–6，例 3–4。</p>
+<p class="small">截至 2026-11-26，在图像模糊集距离、包含单调性、拒答度、Minkowski/Chebyshev 距离及有序锥正规常数的公开检索中，未检得上述一般维数最佳常数及权重分类的相同表述。等价的既有结果仍可能使用其他术语。本稿为待独立审阅的研究短稿。</p>
+<footer class="foot"><span>有序概率单纯形上 ℓᵖ 距离的最佳常数</span><span>3 / 3</span></footer></section></main></html>
